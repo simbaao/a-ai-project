@@ -20,7 +20,6 @@
       --cream: #fff8f0;
       --sage: #b8c58e;
       --text: #3b2635;
-      --white: #ffffff;
     }
 
     * {
@@ -29,9 +28,7 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: "DM Sans", sans-serif;
@@ -39,10 +36,7 @@
       color: var(--text);
     }
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+    a { text-decoration: none; color: inherit; }
 
     .container {
       width: min(1120px, 90%);
@@ -72,9 +66,7 @@
       color: var(--plum);
     }
 
-    .logo span {
-      color: var(--berry);
-    }
+    .logo span { color: var(--berry); }
 
     nav {
       display: flex;
@@ -84,9 +76,7 @@
       font-weight: 600;
     }
 
-    nav a:hover {
-      color: var(--berry);
-    }
+    nav a:hover { color: var(--berry); }
 
     .button {
       display: inline-block;
@@ -150,13 +140,9 @@
       color: var(--plum);
     }
 
-    .hero .button:hover {
-      background: white;
-    }
+    .hero .button:hover { background: white; }
 
-    section {
-      padding: 90px 0;
-    }
+    section { padding: 90px 0; }
 
     .section-heading {
       text-align: center;
@@ -194,9 +180,7 @@
       border-radius: 24px;
     }
 
-    .about-text h2 {
-      margin-bottom: 20px;
-    }
+    .about-text h2 { margin-bottom: 20px; }
 
     .about-text p {
       color: #765e6c;
@@ -236,9 +220,7 @@
       line-height: 1.6;
     }
 
-    .menu-section {
-      background: #f5e8eb;
-    }
+    .menu-section { background: #f5e8eb; }
 
     .menu-card {
       max-width: 760px;
@@ -256,6 +238,7 @@
       height: 100%;
       min-height: 300px;
       object-fit: cover;
+      display: block;
     }
 
     .menu-content {
@@ -284,9 +267,7 @@
       padding: 85px 20px;
     }
 
-    .delivery h2 {
-      color: white;
-    }
+    .delivery h2 { color: white; }
 
     .delivery p {
       max-width: 560px;
@@ -300,9 +281,7 @@
       color: var(--plum);
     }
 
-    .delivery .button:hover {
-      background: white;
-    }
+    .delivery .button:hover { background: white; }
 
     .location-grid {
       display: grid;
@@ -311,9 +290,7 @@
       align-items: center;
     }
 
-    .location-info h2 {
-      margin-bottom: 20px;
-    }
+    .location-info h2 { margin-bottom: 20px; }
 
     .location-info p {
       color: #765e6c;
@@ -379,9 +356,7 @@
       transition: .2s;
     }
 
-    .whatsapp-float:hover {
-      transform: scale(1.08);
-    }
+    .whatsapp-float:hover { transform: scale(1.08); }
 
     @media (max-width: 750px) {
       nav {
@@ -389,9 +364,7 @@
         font-size: 12px;
       }
 
-      nav a:not(.button) {
-        display: none;
-      }
+      nav a:not(.button) { display: none; }
 
       .hero {
         min-height: 560px;
@@ -403,30 +376,20 @@
         grid-template-columns: 1fr;
       }
 
-      .about-image {
-        height: 320px;
-      }
+      .about-image { height: 320px; }
 
-      .features {
-        grid-template-columns: 1fr;
-      }
+      .features { grid-template-columns: 1fr; }
 
-      .menu-card {
-        grid-template-columns: 1fr;
-      }
+      .menu-card { grid-template-columns: 1fr; }
 
       .menu-card img {
         height: 250px;
-        min-height: 0;
+        min-height: 250px;
       }
 
-      .menu-content {
-        padding: 30px;
-      }
+      .menu-content { padding: 30px; }
 
-      section {
-        padding: 65px 0;
-      }
+      section { padding: 65px 0; }
     }
   </style>
 </head>
@@ -475,6 +438,7 @@
           class="about-image"
           src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1000&q=85"
           alt="Açaí servido com acompanhamentos"
+          loading="lazy"
         >
 
         <div class="about-text">
@@ -527,9 +491,12 @@
         </div>
 
         <div class="menu-card">
+
+          <!-- IMAGEM ATUALIZADA -->
           <img
-            src="https://images.unsplash.com/photo-1519996529931-28324d9a630e?auto=format&fit=crop&w=900&q=85"
-            alt="Sobremesa com frutas"
+            src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1000&q=85"
+            alt="Açaí servido com acompanhamentos"
+            loading="lazy"
           >
 
           <div class="menu-content">
@@ -578,9 +545,7 @@
             CEP: 19911-332
           </p>
 
-          <p>
-            📱 (14) 99781-0695
-          </p>
+          <p>📱 (14) 99781-0695</p>
 
           <p>
             Faça seu pedido ou entre em contato para tirar suas dúvidas.
